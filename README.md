@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Airbnb is the world's leading home-sharing and short-term rental marketplace, connecting hosts who offer accommodations and experiences with guests worldwide. The Airbnb developer platform provides connectivity partners — property management systems, channel managers, and experience operators — with APIs to manage listings, reservations, calendars, messaging, reviews, and webhook-based event notifications. Access is restricted to approved partners.
+Airbnb is a global online marketplace that connects hosts offering unique homes, apartments, and experiences with travelers seeking accommodations worldwide. Through its developer platform, approved partners such as property management systems, channel managers, and experience providers can integrate via APIs to create, update, and retrieve listings, manage reservations and calendars, handle messaging and reviews, and receive webhook notifications for real‑time events. The platform emphasizes secure, partner‑only access to ensure reliable and high‑quality travel experiences for guests and hosts alike.
 
 **Areas:** Reservations · Hospitality · Travel · Airbnb · Booking
 
