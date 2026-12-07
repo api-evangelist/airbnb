@@ -102,19 +102,13 @@ Individual events and webhooks the provider emits.
 
 - [/webhook](https://apis.io/channels/airbnb/webhook/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/airbnb/](https://apis.io/graphqls/airbnb/airbnb-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Airbnb Agentic Access](https://apis.io/agentic-access/airbnb/airbnb-agentic-access/)
 
-#### JSON Schema (26)
+#### JSON Schema (27)
 
 The data models the API reads and writes.
 
@@ -136,14 +130,14 @@ The data models the API reads and writes.
 - [ListingCreate](https://apis.io/schemas/airbnb/airbnb-listing-create/)
 - [ListingUpdate](https://apis.io/schemas/airbnb/airbnb-listing-update/)
 - [Message](https://apis.io/schemas/airbnb/airbnb-message/)
+- [Pagination](https://apis.io/schemas/airbnb/airbnb-pagination/)
 - [Photo](https://apis.io/schemas/airbnb/airbnb-photo/)
 - [Pricing](https://apis.io/schemas/airbnb/airbnb-pricing/)
 - [Reservation](https://apis.io/schemas/airbnb/airbnb-reservation/)
 - [Review](https://apis.io/schemas/airbnb/airbnb-review/)
 - [Schedule](https://apis.io/schemas/airbnb/airbnb-schedule/)
 - [ScheduleCreate](https://apis.io/schemas/airbnb/airbnb-schedule-create/)
-- [ScheduleUpdate](https://apis.io/schemas/airbnb/airbnb-schedule-update/)
-- …and 1 more published on APIs.io
+- …and 2 more published on APIs.io
 
 #### JSON Structure (26)
 
@@ -250,12 +244,13 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Airbnb Reviews Api Phrasing Overlay](https://apis.io/overlays/airbnb/airbnb-reviews-api-phrasing-overlay/)
 - [Airbnb Schedules Api Phrasing Overlay](https://apis.io/overlays/airbnb/airbnb-schedules-api-phrasing-overlay/)
 
-#### Governance rules (3)
+#### Governance rules (4)
 
 Spectral rulesets for the provider's contracts.
 
 - [Airbnb — asyncapi rules](https://apis.io/rules/airbnb/airbnb-asyncapi-spectral-rules/)
 - [Airbnb — jsonschema rules](https://apis.io/rules/airbnb/airbnb-jsonschema-spectral-rules/)
+- [Airbnb API Rules](https://apis.io/rules/airbnb/airbnb-rules/)
 - [Airbnb API Rules](https://apis.io/rules/airbnb/airbnb-spectral-rules/)
 
 #### Security (3)
@@ -295,25 +290,27 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.airbnb.com/)
-- [Blog](https://www.airbnb.com/resources/hosting-homes/a/airbnb-newsroom)
+- [Sign up](https://www.airbnb.com/signup_login)
+- [Support](https://www.airbnb.com/help)
+- [Security](https://hackerone.com/airbnb#overview)
 - [Terms of service](https://www.airbnb.com/terms)
 - [Privacy policy](https://www.airbnb.com/privacy)
 - [Status](https://airbnb.statuspage.io/)
 
 ## API Evangelist rating
 
-**Kin Score 44.1** — developing · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 45.8** — developing · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.7 |
 | Contract quality | 70.3 |
 | Contract governance | 27.3 |
-| Operational transparency | 33.3 |
-| Developer ergonomics | 21.4 |
-| Access clarity | 27.7 |
+| Operational transparency | 36.8 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 28.9 |
 
-**Agent readiness 30.4** — agent-ready
+**Agent readiness 31.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -338,10 +335,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
